@@ -1,0 +1,124 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #df5840, #764ba2);
+  min-height: 100vh;
+}
+
+
+.auth-card .message {
+  text-align: center;
+  color: #4a4747;
+  font-size: 14px;
+  margin-top: 22px;
+}
+
+.auth-card .message a {
+  color: #091e7c;
+  font-weight: 700;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.auth-card .message a:hover {
+  color: #5404a4;
+  text-decoration: underline;
+}
+.auth-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.auth-card {
+  background: hsl(0, 18%, 93%);
+  padding: 50px;
+  width: 350px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.auth-card {
+  border: 1px solid #667eea;
+  transition: all 0.4s ease;
+}
+
+.auth-card:hover {
+  border-color: #8f14e0;
+  box-shadow: 0 0 10px rgba(160, 32, 240, 0.5),
+              0 0 25px rgba(160, 32, 240, 0.3);
+}
+
+.auth-card h1 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #333;
+}
+
+.auth-card input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+  transition: all 0.3s ease;
+}
+.auth-card input:nth-of-type(1):hover,
+.auth-card input:nth-of-type(1):focus {
+  border-color: #2343c0;
+  box-shadow: 0 0 8px rgba(35 , 67, 192, 0.5), 0 0 18px rgba(35, 67, 192, 0.25);
+}
+.auth-card input:nth-of-type(2):hover,
+.auth-card input:nth-of-type(2):focus {
+  border-color: #a020f0;
+  box-shadow: 0 0 8px rgba(160, 32, 240, 0.5);
+}
+.auth-card input:nth-of-type(3):hover,
+.auth-card input:nth-of-type(3):focus {
+  border-color: #a020f0;
+  box-shadow: 0 0 8px rgba(176, 25, 173, 0.5);
+}
+
+.auth-card button {
+  width: 100%;
+  padding: 12px;
+  background: #667eea;
+  color: rgb(253, 252, 252);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+
+  transition: all 0.3s ease;
+}
+
+.auth-card button:hover {
+  background: #5404a4;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 18px rgba(84, 4, 164, 0.35); 
+
+}
+
+.auth-card button:active {
+  transform: translateY(-1px);
+}
+
+.auth-card p {
+  text-align: center;
+  margin-top: 18px;
+  color: #555;
+}
+
+.auth-card a {
+  color: #667eea;
+  text-decoration: none;
+  font-weight: bold;
+}
